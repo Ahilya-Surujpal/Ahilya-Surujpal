@@ -28,6 +28,10 @@ While I have a full-stack development foundation, my true passion lies in the di
 ### 📌 Featured Work
 * **[XL Bonds KZN — Home Loan Application & Management Platform](https://github.com):** Collaborated with a KwaZulu-Natal mortgage brokerage to research, analyze, and design a POPIA-compliant home loan web platform. Led **requirements discovery, end-to-end user flow mapping, wireframing, high-fidelity UI design, Domain Modelling, Azure cost/scalability analysis**, and **ADKAR change management**.
 
+* **[Guildnet — All-in-One Gaming Community Mobile App](https://github.com):** Designed a unified Android community concept combining real-time squad chat, discussion forums, and game wikis. Led **competitive benchmarking (Discord, Reddit, Fandom), requirements specification (95 functional requirements), brand/logo design, navigation architecture**, and **20 Light & Dark Mode UI screens**.
+
+* **[Smart-X — IoT Monitoring, Predictive Alerts & Mesh Routing Platform](https://github.com/Ahilya-Surujpal/SmartX-Case):** Independently engineered a full-stack simulated IoT telemetry platform (.NET 10 Minimal API & React) featuring real-time sensor validation, predictive anomaly alerts, command history undo stacks, and an interactive mesh topology dashboard. Led **system research, requirements engineering, data flow architecture, and interactive UI/UX visualization**.
+
 ---
 
 ### 📫 Let's Connect
